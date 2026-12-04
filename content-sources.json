@@ -202,6 +202,24 @@
       "licenseCheckDate": "2026-11-14",
       "verifiedLicense": "Project Gutenberg lists this English translation as public domain in the USA. Newly written retelling, Chinese translation, guide and cover schematic: CC BY 4.0.",
       "notes": "英文与中文为节选改写；封面为本站原创交通与地球示意图，正文采用纯文字分页。"
+    },
+    {
+      "id": "robin-deep-retold",
+      "title": "Robin Hood: The Greenwood and the Crown",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10148",
+      "sourceSHA256": "fb100a5cd6e9e1c3827a9691ab306c4141f7632fdf5ca5d47b5e45f299c508f6",
+      "licenseCheckDate": "2026-12-04",
+      "verifiedLicense": "Public-domain source author and source text. New English retelling, Chinese translation, guide and vector cover: CC BY 4.0.",
+      "notes": "原著：Howard Pyle，The Merry Adventures of Robin Hood（1883），依据项目保存的Project Gutenberg #10148公版原文重新节选改写。本站英文、逐句中文、导读及原创封面：CC BY 4.0。非原著全文，非官方分级版本，蓝思值未测评。保留主要角色与完整生命弧线，压缩诗歌和血腥细节；叙述过渡与人物理解为本版重述，不是原文引语。"
+    },
+    {
+      "id": "mysterious-island-deep-retold",
+      "title": "The Mysterious Island: A Home in the Unknown",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/8993",
+      "sourceSHA256": "3a504dce134753b5453eb2a0ffbb22e0702f8aa78ae39787a70e938425495d36",
+      "licenseCheckDate": "2026-12-04",
+      "verifiedLicense": "Public-domain source author and source text. New English retelling, Chinese translation, guide and vector cover: CC BY 4.0.",
+      "notes": "原著：Jules Verne；依据Stephen W. White 1876年英文译本（Project Gutenberg #8993）重新节选改写。本站英文、逐句中文、导读及原创封面：CC BY 4.0。非原著全文，非官方分级版本，蓝思值未测评。扩展建造依赖、团队协作、艾尔通与悬疑线，保留尼摩背景与原作结局；叙述过渡与解读为新编，不是原文引语。人物Pencroft采用前版统一拼写，小船Good Luck采用White译名。"
     }
   ],
   "originalReaders": "Three AI-assisted original simple-English readers and diagrams, CC BY 4.0. Their linked factual sources retain their own rights."
