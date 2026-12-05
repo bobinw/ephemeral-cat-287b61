@@ -220,6 +220,15 @@
       "licenseCheckDate": "2026-12-04",
       "verifiedLicense": "Public-domain source author and source text. New English retelling, Chinese translation, guide and vector cover: CC BY 4.0.",
       "notes": "原著：Jules Verne；依据Stephen W. White 1876年英文译本（Project Gutenberg #8993）重新节选改写。本站英文、逐句中文、导读及原创封面：CC BY 4.0。非原著全文，非官方分级版本，蓝思值未测评。扩展建造依赖、团队协作、艾尔通与悬疑线，保留尼摩背景与原作结局；叙述过渡与解读为新编，不是原文引语。人物Pencroft采用前版统一拼写，小船Good Luck采用White译名。"
+    },
+    {
+      "id": "master-world-retold",
+      "title": "The Master of the World",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/3809",
+      "sourceSHA256": "8009bf516366bf165953907de2580a012d9353423f8900f70b5220b0db13fb16",
+      "licenseCheckDate": "2026-12-05",
+      "verifiedLicense": "Public-domain source author and source text. New English retelling, Chinese translation, guide and vector cover: CC BY 4.0.",
+      "notes": "原著：Jules Verne，The Master of the World（1904），依据Project Gutenberg #3809英文文本重新节选改写；该电子书元数据未署英文译者姓名。本站简明英文、逐句中文、导读与原创封面：CC BY 4.0。非原著全文，非官方分级版本，蓝思值未测评。由原作第一人称改为限于调查者所知的第三人称重述，保留主要追捕、前作背景与结局，压缩重复议论及暴力细节；解释性过渡不作原文引语。"
     }
   ],
   "originalReaders": "Three AI-assisted original simple-English readers and diagrams, CC BY 4.0. Their linked factual sources retain their own rights."
